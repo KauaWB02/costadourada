@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Água Mineral em Maragogi | Costa Dourada, 30 anos</title>
+  <meta name="description" content="Água mineral da Costa Dourada, direto da nossa fonte em Maragogi (AL). Garrafão de 20 litros e garrafas de 1,5 L e 500 mL, com entrega em Maragogi e região. Peça pelo WhatsApp." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:title" content="Água Mineral em Maragogi | Costa Dourada, 30 anos" />
+  <meta property="og:description" content="Água mineral direto da nossa fonte em Maragogi (AL). Garrafão de 20 L e garrafas, com entrega. Peça pelo WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Água Mineral Costa Dourada" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- Depois do deploy na Vercel, troque pelas URLs reais do projeto (ex.: https://costadourada.vercel.app/). -->
+  <link rel="canonical" href="https://costadourada.vercel.app/" />
+  <meta property="og:url" content="https://costadourada.vercel.app/" />
+  <meta property="og:image" content="https://costadourada.vercel.app/assets/og-image.jpg" />
+  <meta name="twitter:image" content="https://costadourada.vercel.app/assets/og-image.jpg" />
+  <meta name="theme-color" content="#f5f7fa" />
+  <link rel="stylesheet" href="assets/cookies.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232B1B9E'/%3E%3Cpath d='M16 5S8.5 13 8.5 18.5a7.5 7.5 0 0 0 15 0C23.5 13 16 5 16 5z' fill='%23fff'/%3E%3C/svg%3E" />
+
+  <!-- Fontes hospedadas no próprio site: sem requisição a terceiros e sem bloquear a renderização -->
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Água Mineral Costa Dourada",
+    "description": "Água mineral natural direto da fonte em Maragogi (AL).",
+    "url": "https://costadourada.vercel.app/",
+    "image": "https://costadourada.vercel.app/assets/og-image.jpg",
+    "telephone": "+55 82 3296-9103",
+    "email": "aguacostadourada@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rodovia AL-101 km 06, Ponta de Mangue",
+      "addressLocality": "Maragogi",
+      "addressRegion": "AL",
+      "postalCode": "57955-000",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -8.952001,
+      "longitude": -35.172171
+    },
+    "openingHours": "Mo-Sa 08:00-18:00",
+    "areaServed": { "@type": "AdministrativeArea", "name": "Maragogi e região, Alagoas" },
+    "knowsAbout": ["água mineral", "garrafão de água 20 litros", "entrega de água"],
+    "sameAs": ["https://www.instagram.com/agua.costadourada/"]
+  }
+  </script>
+
+  <style>
+    @font-face {
+      font-family: "DM Sans";
+      font-style: normal;
+      font-weight: 400 500;
+      font-display: swap;
+      src: url("assets/fonts/dm-sans-latin.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Newsreader";
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url("assets/fonts/newsreader-latin.woff2") format("woff2");
+    }
+
+    :root {
+      /* Neutros claros, família "ink" (água) */
+      --page: #f5f7fa;
+      --card: #ffffff;
+      --raised: #eceff4;
+      --line: rgba(17, 24, 39, .08);
+      --text: #111827;
+      --text-2: #4b5565;
+      --text-3: #667085;
+
+      /* Neutros escuros, mesma família */
+      --d-deep: #07080d;
+      --d-page: #0b0d14;
+      --d-text: #eef0f5;
+      --d-text-2: #a3a9b8;
+      --d-text-3: #7a8296;
+      --d-line: rgba(238, 240, 245, .08);
+
+      /* Marca: azul só no logo e nos links, amarelo só no botão principal */
+      --blue: #2b1b9e;
+      --yellow: #ffd21f;
+      --yellow-hover: #f2bc00;
+
+      --ease: cubic-bezier(.22, 1, .36, 1);
+      --container: 1200px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 26px;
+      font-weight: 400;
+      color: var(--text);
+      background: var(--page);
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; }
+    h1, h2, h3, p, dl, dd, ul, ol { margin: 0; padding: 0; }
+    ul, ol { list-style: none; }
+
+    h1, h2 {
+      font-family: "Newsreader", Georgia, "Times New Roman", serif;
+      font-weight: 400;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -64px;
+      background: var(--text);
+      color: var(--card);
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-weight: 500;
+      z-index: 100;
+      text-decoration: none;
+    }
+    .skip-link:focus { top: 16px; }
+
+    :focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 4px;
+      border-radius: 6px;
+    }
+    .on-dark :focus-visible { outline-color: var(--yellow); }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    @media (min-width: 768px) { .container { padding: 0 32px; } }
+
+    .section { padding: 80px 0; scroll-margin-top: 64px; }
+    @media (min-width: 1024px) { .section { padding: 128px 0; } }
+
+    .h2 {
+      font-size: clamp(32px, 3.6vw, 44px);
+      line-height: 1.12;
+      letter-spacing: -.02em;
+      color: var(--text);
+      text-wrap: balance;
+    }
+
+    /* ---------- Botões ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 48px;
+      padding: 0 20px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      font-family: inherit;
+      font-size: 15px;
+      line-height: 1;
+      font-weight: 500;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background-color 150ms var(--ease), color 150ms var(--ease), border-color 150ms var(--ease), transform 150ms var(--ease);
+    }
+    .btn:active { transform: scale(.98); }
+    .btn svg,
+    .icon {
+      width: 18px;
+      height: 18px;
+      flex: none;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .btn-sm { height: 36px; padding: 0 16px; font-size: 14px; }
+
+    .btn-primary {
+      background: var(--yellow);
+      color: var(--text);
+      box-shadow: inset 0 0 0 1px rgba(17, 24, 39, .1);
+    }
+    .btn-primary:hover { background: var(--yellow-hover); }
+
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border-color: var(--line);
+    }
+    .btn-secondary:hover { background: var(--raised); }
+
+    .link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text);
+      text-decoration: underline;
+      text-decoration-color: rgba(17, 24, 39, .24);
+      text-underline-offset: 6px;
+      transition: color 150ms var(--ease), text-decoration-color 150ms var(--ease);
+    }
+    .link:hover { color: var(--blue); text-decoration-color: var(--blue); }
+    .on-dark .link { color: var(--d-text); text-decoration-color: rgba(238, 240, 245, .32); }
+    .on-dark .link:hover { color: var(--yellow); text-decoration-color: var(--yellow); }
+
+    /* ---------- Cabeçalho ---------- */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid transparent;
+      transition: background-color 180ms var(--ease), border-color 180ms var(--ease);
+    }
+    .site-header.scrolled {
+      background: var(--page);
+      border-bottom-color: var(--line);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-size: 18px;
+      line-height: 1;
+      font-weight: 500;
+      color: var(--text);
+    }
+    .brand svg { width: 20px; height: 20px; fill: var(--blue); }
+    .nav { display: none; gap: 32px; margin-left: auto; margin-right: 32px; }
+    .nav a {
+      font-size: 14px;
+      line-height: 20px;
+      color: var(--text-2);
+      text-decoration: none;
+      transition: color 150ms var(--ease);
+    }
+    .nav a:hover { color: var(--text); }
+    @media (min-width: 900px) { .nav { display: flex; } }
+
+    /* ---------- Hero (cena) ---------- */
+    .hero { position: relative; background: var(--page); }
+    .hero-copy {
+      position: relative;
+      z-index: 2;
+      padding-top: 112px;
+      padding-bottom: 32px;
+    }
+    .hero-meta {
+      font-size: 14px;
+      line-height: 20px;
+      color: var(--text-2);
+    }
+    .hero h1 {
+      margin-top: 16px;
+      max-width: 14ch;
+      font-size: clamp(40px, 6vw, 72px);
+      line-height: 1.04;
+      letter-spacing: -.025em;
+      text-wrap: balance;
+    }
+    .hero-sub {
+      margin-top: 24px;
+      max-width: 36rem;
+      font-size: 18px;
+      line-height: 28px;
+      color: var(--text-2);
+    }
+    .hero-actions {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px 24px;
+    }
+    @media (max-width: 639px) {
+      .hero-actions .btn-primary { width: 100%; }
+    }
+
+    .hero-media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+    }
+    .hero-media picture { display: block; width: 100%; height: 100%; }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 84% center;
+    }
+    .hero-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, var(--page) 0%, rgba(245, 247, 250, 0) 24%),
+        linear-gradient(0deg, var(--page) 0%, rgba(245, 247, 250, 0) 24%);
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        display: flex;
+        align-items: center;
+        min-height: clamp(640px, 100svh, 880px);
+      }
+      .hero-copy { padding-top: 128px; padding-bottom: 64px; }
+      .hero-media {
+        position: absolute;
+        inset: 0;
+        aspect-ratio: auto;
+      }
+      .hero-media img { object-position: 82% center; }
+      .hero-media::after {
+        background:
+          linear-gradient(90deg, rgba(245, 247, 250, .92) 0%, rgba(245, 247, 250, .72) 32%, rgba(245, 247, 250, 0) 62%),
+          linear-gradient(0deg, var(--page) 0%, rgba(245, 247, 250, 0) 20%);
+      }
+    }
+
+    /* Única entrada da página: o conteúdo do hero sobe 8px.
+       Sem opacidade zero e sem atraso: o texto já aparece na primeira pintura (melhor LCP). */
+    .hero-copy > * {
+      animation: rise 300ms var(--ease) both;
+    }
+    @keyframes rise {
+      from { transform: translateY(8px); }
+      to { transform: none; }
+    }
+
+    /* ---------- Fatos ---------- */
+    .facts { padding-top: 16px; }
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid var(--line);
+    }
+    @media (min-width: 900px) { .facts-grid { grid-template-columns: repeat(4, 1fr); } }
+    .fact {
+      padding: 24px 24px 24px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    @media (min-width: 900px) { .fact { border-bottom: 0; } }
+    .fact-figure {
+      font-size: 28px;
+      line-height: 1;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+    }
+    .fact-label {
+      margin-top: 8px;
+      font-size: 14px;
+      line-height: 20px;
+      color: var(--text-2);
+    }
+
+    /* ---------- Sobre ---------- */
+    .about-grid { display: grid; gap: 32px; }
+    @media (min-width: 900px) {
+      .about-grid { grid-template-columns: 5fr 6fr; gap: 96px; align-items: start; }
+    }
+    .about-text p { color: var(--text-2); }
+    .about-text p + p { margin-top: 16px; }
+    .about-text .lead { font-size: 18px; line-height: 28px; color: var(--text); }
+    .tagline {
+      margin-top: 32px;
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 24px;
+      line-height: 32px;
+      letter-spacing: -.01em;
+      color: var(--text);
+    }
+
+    .values {
+      margin-top: 80px;
+      padding-top: 32px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px 24px;
+    }
+    @media (min-width: 900px) { .values { grid-template-columns: repeat(4, 1fr); gap: 32px; } }
+    .value h3 { font-size: 16px; line-height: 24px; font-weight: 500; }
+    .value p { margin-top: 4px; font-size: 14px; line-height: 20px; color: var(--text-2); }
+
+    /* ---------- Passos ---------- */
+    .steps-section {
+      background: var(--card);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .steps {
+      position: relative;
+      margin-top: 48px;
+      display: grid;
+      gap: 32px 24px;
+      counter-reset: step;
+    }
+    @media (min-width: 640px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1100px) { .steps { grid-template-columns: repeat(4, 1fr); margin-top: 64px; gap: 24px; } }
+    .step { position: relative; padding-top: 24px; border-top: 1px solid var(--line); }
+    .step-index {
+      font-size: 12px;
+      line-height: 16px;
+      letter-spacing: .02em;
+      font-variant-numeric: tabular-nums;
+      color: var(--text-3);
+    }
+    .step h3 { margin-top: 12px; font-size: 18px; line-height: 24px; font-weight: 500; }
+    .step p { margin-top: 8px; font-size: 14px; line-height: 20px; color: var(--text-2); }
+
+    /* Assinatura: linha d'água ligando as etapas */
+    @media (min-width: 1100px) {
+      .step { border-top: 0; padding-top: 40px; padding-right: 16px; }
+      .steps::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 10px;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10'%3E%3Cpath d='M0 5 Q6 1 12 5 T24 5' fill='none' stroke='%232B1B9E' stroke-opacity='.55' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x left center;
+      }
+      .step::before {
+        content: "";
+        position: absolute;
+        top: 1px;
+        left: 0;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--blue);
+      }
+    }
+
+    /* ---------- Produtos ---------- */
+    .products-grid { display: grid; gap: 40px; align-items: center; }
+    @media (min-width: 900px) { .products-grid { grid-template-columns: 7fr 5fr; gap: 64px; } }
+    .products-media {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--card);
+    }
+    .products-media picture { display: block; }
+    .products-media img {
+      width: 100%;
+      height: auto;
+    }
+    .product-list { margin-top: 32px; border-bottom: 1px solid var(--line); }
+    .product-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 0;
+      border-top: 1px solid var(--line);
+    }
+    .product-name {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      font-size: 18px;
+      line-height: 24px;
+      font-weight: 500;
+    }
+    .product-meta {
+      font-size: 13px;
+      line-height: 16px;
+      font-variant-numeric: tabular-nums;
+      color: var(--text-3);
+    }
+    .product-desc { margin-top: 4px; font-size: 14px; line-height: 20px; color: var(--text-2); }
+
+    /* ---------- Contato (bloco escuro) ---------- */
+    .contact { background: var(--d-page); color: var(--d-text); }
+    .contact-grid { display: grid; gap: 48px; }
+    @media (min-width: 900px) { .contact-grid { grid-template-columns: 5fr 6fr; gap: 96px; align-items: start; } }
+    .contact .h2 { color: var(--d-text); }
+    .contact-text {
+      margin-top: 16px;
+      max-width: 32rem;
+      font-size: 18px;
+      line-height: 28px;
+      color: var(--d-text-2);
+    }
+    .contact-actions {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px 24px;
+    }
+    @media (max-width: 639px) { .contact-actions .btn-primary { width: 100%; } }
+    .details { border-bottom: 1px solid var(--d-line); }
+    .details-row {
+      display: grid;
+      gap: 4px;
+      padding: 20px 0;
+      border-top: 1px solid var(--d-line);
+    }
+    @media (min-width: 640px) { .details-row { grid-template-columns: 160px 1fr; gap: 24px; } }
+    .details dt { font-size: 14px; line-height: 20px; color: var(--d-text-3); }
+    .details dd { font-size: 16px; line-height: 24px; color: var(--d-text); }
+    .details a { text-decoration: none; transition: color 150ms var(--ease); }
+    .details a:hover { color: var(--yellow); }
+
+    /* ---------- Formulário de e-mail ---------- */
+    .email { background: var(--card); border-top: 1px solid var(--line); }
+    .email-grid { display: grid; gap: 40px; }
+    @media (min-width: 900px) {
+      .email-grid { grid-template-columns: 5fr 6fr; gap: 96px; align-items: start; }
+    }
+    .email-text {
+      margin-top: 16px;
+      max-width: 32rem;
+      font-size: 18px;
+      line-height: 28px;
+      color: var(--text-2);
+    }
+    .form { display: grid; gap: 20px; }
+    .field { display: grid; gap: 8px; }
+    .field label {
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 500;
+      color: var(--text);
+    }
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(17, 24, 39, .16);
+      background: var(--card);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 16px;
+      line-height: 24px;
+      transition: border-color 150ms var(--ease), box-shadow 150ms var(--ease);
+    }
+    .field textarea { min-height: 120px; resize: vertical; }
+    .field input:hover,
+    .field select:hover,
+    .field textarea:hover { border-color: rgba(17, 24, 39, .28); }
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(43, 27, 158, .18);
+    }
+    .form .btn { justify-self: start; }
+    .form-note { font-size: 13px; line-height: 20px; color: var(--text-3); }
+    @media (max-width: 639px) {
+      .form .btn { width: 100%; justify-self: stretch; }
+    }
+
+    .form-aviso { font-size: 14px; line-height: 20px; color: var(--text-2); min-height: 20px; }
+
+    /* ---------- Mapa ---------- */
+    .map-wrap { margin-top: 64px; }
+    .map {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--d-line);
+      background: var(--d-page);
+    }
+    .map iframe {
+      display: block;
+      width: 100%;
+      height: 280px;
+      border: 0;
+    }
+    @media (min-width: 768px) { .map iframe { height: 400px; } }
+    .map-link { margin-top: 16px; }
+
+    /* ---------- Rodapé ---------- */
+    .site-footer { background: var(--d-deep); color: var(--d-text-2); padding: 40px 0; }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+    @media (min-width: 768px) { .footer-inner { flex-direction: row; align-items: center; } }
+    .site-footer .brand { color: var(--d-text); }
+    .site-footer .brand svg { fill: var(--d-text); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px; line-height: 20px; }
+    .footer-links a { color: var(--d-text-2); text-decoration: none; transition: color 150ms var(--ease); }
+    .footer-links a:hover { color: var(--d-text); }
+    .footer-links button {
+      padding: 0;
+      border: 0;
+      background: none;
+      font: inherit;
+      color: var(--d-text-2);
+      cursor: pointer;
+      transition: color 150ms var(--ease);
+    }
+    .footer-links button:hover { color: var(--d-text); }
+    .legal {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--d-line);
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--d-text-3);
+    }
+
+    /* ---------- Botão flutuante (mobile) ---------- */
+    .wa-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 60;
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--yellow);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      box-shadow: inset 0 0 0 1px rgba(17, 24, 39, .1), 0 8px 24px rgba(0, 0, 0, .12);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 200ms var(--ease), transform 200ms var(--ease), background-color 150ms var(--ease);
+    }
+    .wa-float.show { opacity: 1; transform: none; pointer-events: auto; }
+    .wa-float:hover { background: var(--yellow-hover); }
+    .wa-float svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    @media (min-width: 900px) { .wa-float { display: none; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation: none !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Costa Dourada, início">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5S5.5 9.4 5.5 14a6.5 6.5 0 0 0 13 0C18.5 9.4 12 2.5 12 2.5z"/></svg>
+        Costa Dourada
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#fonte">A Costa Dourada</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" data-wa="geral" href="https://wa.me/558232969103">Pedir no WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- Hero: cena + texto no espaço calmo da imagem -->
+    <section class="hero" id="topo">
+      <div class="container hero-copy">
+        <p class="hero-meta">Maragogi, Alagoas · desde 1995</p>
+        <h1>Água mineral direto da nossa fonte em Maragogi</h1>
+        <p class="hero-sub">Há 30 anos a Costa Dourada engarrafa a água da própria fonte e entrega para casas, comércios e empresas de Maragogi e região</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" data-wa="hero" href="https://wa.me/558232969103">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+            Pedir pelo WhatsApp
+          </a>
+          <a class="link" href="#fonte">
+            Conheça nossa história
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <picture>
+          <source type="image/webp" srcset="assets/hero-fonte-800.webp 800w, assets/hero-fonte-1280.webp 1280w" sizes="100vw" />
+          <source type="image/jpeg" srcset="assets/hero-fonte-800.jpg 800w, assets/hero-fonte.jpg 1280w" sizes="100vw" />
+          <img src="assets/hero-fonte.jpg" width="1280" height="720" fetchpriority="high" decoding="async" alt="Garrafão de água mineral Costa Dourada sobre uma bancada de pedra clara, com o mar ao fundo" />
+        </picture>
+      </div>
+    </section>
+
+    <!-- Fatos -->
+    <section class="facts" aria-label="Costa Dourada em fatos">
+      <div class="container">
+        <div class="facts-grid">
+          <div class="fact">
+            <p class="fact-figure">30 anos</p>
+            <p class="fact-label">de água mineral em Maragogi</p>
+          </div>
+          <div class="fact">
+            <p class="fact-figure">1 fonte</p>
+            <p class="fact-label">própria, de onde vem toda a nossa água</p>
+          </div>
+          <div class="fact">
+            <p class="fact-figure">Local</p>
+            <p class="fact-label">envase e equipe da região</p>
+          </div>
+          <div class="fact">
+            <p class="fact-figure">Entrega</p>
+            <p class="fact-label">em Maragogi e região</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre + valores -->
+    <section class="section" id="fonte" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <div class="about-grid">
+          <h2 class="h2" id="titulo-sobre">Uma empresa de Maragogi, feita por quem é daqui</h2>
+          <div class="about-text">
+            <p class="lead">A Costa Dourada nasceu com um objetivo simples: levar água mineral de qualidade, direto da fonte, para as famílias e os negócios da nossa região.</p>
+            <p>Ao longo de 30 anos crescemos sem perder o que nos trouxe até aqui: trabalho, respeito às nossas raízes e compromisso com quem confia na nossa água.</p>
+            <p class="tagline">Pureza e qualidade direto da fonte</p>
+          </div>
+        </div>
+
+        <ul class="values" aria-label="Nossos valores">
+          <li class="value">
+            <h3>Trabalho</h3>
+            <p>O trabalho por aqui não para</p>
+          </li>
+          <li class="value">
+            <h3>Liberdade</h3>
+            <p>Construir um futuro melhor</p>
+          </li>
+          <li class="value">
+            <h3>Família</h3>
+            <p>Parte da rotina de tantas famílias</p>
+          </li>
+          <li class="value">
+            <h3>Raízes</h3>
+            <p>Sem esquecer de onde viemos</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Passos -->
+    <section class="section steps-section" id="como-chega" aria-labelledby="titulo-passos">
+      <div class="container">
+        <h2 class="h2" id="titulo-passos">Da fonte à sua casa</h2>
+        <ol class="steps">
+          <li class="step">
+            <p class="step-index">01</p>
+            <h3>A fonte</h3>
+            <p>A água vem da nossa fonte, em Maragogi</p>
+          </li>
+          <li class="step">
+            <p class="step-index">02</p>
+            <h3>O envase</h3>
+            <p>Garrafões e garrafas são envasados e rotulados na nossa própria estrutura</p>
+          </li>
+          <li class="step">
+            <p class="step-index">03</p>
+            <h3>A equipe</h3>
+            <p>Um time dedicado acompanha cada etapa, do envase à carga</p>
+          </li>
+          <li class="step">
+            <p class="step-index">04</p>
+            <h3>A entrega</h3>
+            <p>A água chega a casas, comércios e empresas de Maragogi e região</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Produtos -->
+    <section class="section" id="produtos" aria-labelledby="titulo-produtos">
+      <div class="container">
+        <div class="products-grid">
+          <div class="products-media">
+            <picture>
+              <source type="image/webp" srcset="assets/linha-produtos-640.webp 640w, assets/linha-produtos-1152.webp 1152w" sizes="(min-width: 1264px) 660px, (min-width: 900px) 55vw, 100vw" />
+              <source type="image/jpeg" srcset="assets/linha-produtos-640.jpg 640w, assets/linha-produtos.jpg 1152w" sizes="(min-width: 1264px) 660px, (min-width: 900px) 55vw, 100vw" />
+              <img src="assets/linha-produtos.jpg" width="1152" height="864" loading="lazy" decoding="async" alt="Garrafão de 20 litros, garrafa de 1,5 litro e garrafa de 500 mililitros da Costa Dourada, lado a lado" />
+            </picture>
+          </div>
+          <div>
+            <h2 class="h2" id="titulo-produtos">A água da Costa Dourada em três formatos</h2>
+            <div class="product-list">
+              <div class="product-row">
+                <div>
+                  <p class="product-name">Garrafão <span class="product-meta">20 L</span></p>
+                  <p class="product-desc">Para casa, comércio e escritório</p>
+                </div>
+                <a class="btn btn-secondary btn-sm" data-wa="garrafao" href="https://wa.me/558232969103" aria-label="Pedir garrafão de 20 L pelo WhatsApp">Pedir</a>
+              </div>
+              <div class="product-row">
+                <div>
+                  <p class="product-name">Garrafa grande <span class="product-meta">1,5 L</span></p>
+                  <p class="product-desc">Para a geladeira e o dia a dia</p>
+                </div>
+                <a class="btn btn-secondary btn-sm" data-wa="garrafa" href="https://wa.me/558232969103" aria-label="Pedir garrafa de 1,5 L pelo WhatsApp">Pedir</a>
+              </div>
+              <div class="product-row">
+                <div>
+                  <p class="product-name">Garrafa pequena <span class="product-meta">500 mL</span></p>
+                  <p class="product-desc">Para levar para onde for</p>
+                </div>
+                <a class="btn btn-secondary btn-sm" data-wa="pequenas" href="https://wa.me/558232969103" aria-label="Pedir garrafa de 500 mL pelo WhatsApp">Pedir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E-mail -->
+    <section class="section email" id="email" aria-labelledby="titulo-email">
+      <div class="container email-grid">
+        <div>
+          <h2 class="h2" id="titulo-email">Prefere mandar um e-mail?</h2>
+          <p class="email-text">Deixe seus dados e a Costa Dourada responde pelo seu e-mail.</p>
+        </div>
+        <form class="form" id="emailForm">
+          <div class="field">
+            <label for="f-nome">Nome</label>
+            <input id="f-nome" name="nome" type="text" autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="f-email">E-mail para resposta</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="f-estado">Estado onde você mora</label>
+            <select id="f-estado" name="estado" required aria-describedby="estado-aviso">
+              <option value="">Escolha seu estado</option>
+              <option value="AC">Acre</option>
+              <option value="AL">Alagoas</option>
+              <option value="AP">Amapá</option>
+              <option value="AM">Amazonas</option>
+              <option value="BA">Bahia</option>
+              <option value="CE">Ceará</option>
+              <option value="DF">Distrito Federal</option>
+              <option value="ES">Espírito Santo</option>
+              <option value="GO">Goiás</option>
+              <option value="MA">Maranhão</option>
+              <option value="MT">Mato Grosso</option>
+              <option value="MS">Mato Grosso do Sul</option>
+              <option value="MG">Minas Gerais</option>
+              <option value="PA">Pará</option>
+              <option value="PB">Paraíba</option>
+              <option value="PR">Paraná</option>
+              <option value="PE">Pernambuco</option>
+              <option value="PI">Piauí</option>
+              <option value="RJ">Rio de Janeiro</option>
+              <option value="RN">Rio Grande do Norte</option>
+              <option value="RS">Rio Grande do Sul</option>
+              <option value="RO">Rondônia</option>
+              <option value="RR">Roraima</option>
+              <option value="SC">Santa Catarina</option>
+              <option value="SP">São Paulo</option>
+              <option value="SE">Sergipe</option>
+              <option value="TO">Tocantins</option>
+            </select>
+            <p class="form-aviso" id="estado-aviso" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-produto">Produto de interesse</label>
+            <select id="f-produto" name="produto">
+              <option value="">Escolha um produto</option>
+              <option>Garrafão 20 L</option>
+              <option>Garrafa 1,5 L</option>
+              <option>Garrafa 500 mL</option>
+              <option>Ainda não sei</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-mensagem">Mensagem</label>
+            <textarea id="f-mensagem" name="mensagem" rows="4" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Enviar e-mail</button>
+          <p class="form-note">Ao enviar, seu aplicativo de e-mail abre com a mensagem pronta.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section contact on-dark" id="contato" aria-labelledby="titulo-contato">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="h2" id="titulo-contato">Peça sua água Costa Dourada</h2>
+          <p class="contact-text">Chame no WhatsApp, diga o que precisa e o seu bairro</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" data-wa="final" href="https://wa.me/558232969103">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+              Pedir pelo WhatsApp
+            </a>
+            <a class="link" href="https://www.instagram.com/agua.costadourada/" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              Seguir no Instagram
+            </a>
+          </div>
+        </div>
+
+        <dl class="details">
+          <div class="details-row">
+            <dt>Endereço</dt>
+            <!-- Dado fictício: substituir pelo endereço real -->
+            <dd>Rodovia AL-101 km 06, Ponta de Mangue<br />Maragogi (AL), CEP 57955-000</dd>
+          </div>
+          <div class="details-row">
+            <dt>Horário</dt>
+            <dd>Segunda a sábado, 8h às 18h</dd>
+          </div>
+          <div class="details-row">
+            <dt>WhatsApp</dt>
+            <dd><a href="https://wa.me/558232969103" data-wa="contato">(82) 3296-9103</a></dd>
+          </div>
+          <div class="details-row">
+            <dt>Instagram</dt>
+            <dd><a href="https://www.instagram.com/agua.costadourada/" target="_blank" rel="noopener noreferrer">@agua.costadourada</a></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="container map-wrap">
+        <div class="map">
+          <iframe
+            title="Mapa com a localização da Costa Dourada em Maragogi, Alagoas"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-35.182171%2C-8.962001%2C-35.162171%2C-8.942001&amp;layer=mapnik&amp;marker=-8.952001%2C-35.172171"></iframe>
+        </div>
+        <a class="link map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rodovia+AL-101+km+06+Ponta+de+Mangue+Maragogi+AL" target="_blank" rel="noopener noreferrer">
+          Abrir no Google Maps
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#topo" class="brand" aria-label="Costa Dourada, início">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5S5.5 9.4 5.5 14a6.5 6.5 0 0 0 13 0C18.5 9.4 12 2.5 12 2.5z"/></svg>
+          Costa Dourada
+        </a>
+        <nav class="footer-links" aria-label="Rodapé">
+          <a href="https://www.instagram.com/agua.costadourada/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://wa.me/558232969103" data-wa="contato">WhatsApp</a>
+          <a href="privacidade.html">Política de privacidade</a>
+          <button type="button" id="cookiePrefs">Preferências de cookies</button>
+        </nav>
+      </div>
+      <p class="legal">© 2026 Água Mineral Costa Dourada · CNPJ 00.741.946/0001-09 · Maragogi, AL</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" id="waFloat" data-wa="contato" href="https://wa.me/558232969103" aria-label="Falar com a Costa Dourada no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+  </a>
+
+  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Aviso de cookies" hidden>
+    <p>Usamos cookies de análise (Google Analytics) para entender como o site é usado e melhorar a página. Você escolhe se aceita. <a href="privacidade.html#cookies">Saiba mais</a></p>
+    <div class="cookie-actions">
+      <button type="button" id="cookieNo">Recusar</button>
+      <button type="button" id="cookieYes">Aceitar</button>
+    </div>
+  </div>
+
+  <script src="assets/cookies.js"></script>
+  <script>
+    (function () {
+      var WA_NUMBER = "558232969103";
+      // Mensagens do WhatsApp: cada botão envia um texto completo, com campos para o cliente preencher
+      var ORDER_CLOSING = "Podem me passar o valor e o prazo de entrega? Obrigado!";
+      var DEFAULT_MSG =
+        "Olá! Vim pelo site da Costa Dourada e gostaria de fazer um pedido.\n\n" +
+        "Produto:\nQuantidade:\nEndereço de entrega (bairro, cidade e estado):\n\n" + ORDER_CLOSING;
+      var MESSAGES = {
+        garrafao:
+          "Olá! Vim pelo site da Costa Dourada e gostaria de pedir um garrafão de 20 L.\n\n" +
+          "Quantidade:\nEndereço de entrega (bairro, cidade e estado):\n\n" + ORDER_CLOSING,
+        garrafa:
+          "Olá! Vim pelo site da Costa Dourada e gostaria de pedir garrafas de 1,5 L.\n\n" +
+          "Quantidade:\nEndereço de entrega (bairro, cidade e estado):\n\n" + ORDER_CLOSING,
+        pequenas:
+          "Olá! Vim pelo site da Costa Dourada e gostaria de pedir garrafas de 500 mL.\n\n" +
+          "Quantidade:\nEndereço de entrega (bairro, cidade e estado):\n\n" + ORDER_CLOSING,
+        contato:
+          "Olá! Vim pelo site da Costa Dourada e gostaria de falar com a equipe.\n\n" +
+          "Podem me ajudar? Obrigado!"
+      };
+
+      // Cada botão do WhatsApp leva a mensagem certa e uma origem para medir
+      document.querySelectorAll("[data-wa]").forEach(function (el) {
+        var key = el.getAttribute("data-wa");
+        var text = MESSAGES[key] || DEFAULT_MSG;
+        el.setAttribute(
+          "href",
+          "https://wa.me/" + WA_NUMBER +
+          "?text=" + encodeURIComponent(text) +
+          "&utm_source=site&utm_medium=landing&utm_campaign=" + encodeURIComponent(key)
+        );
+        // Conta o clique por botão no Google Analytics (só se o visitante aceitou os cookies)
+        el.addEventListener("click", function () {
+          if (window.cdTrack) window.cdTrack("whatsapp_click", { botao: key });
+        });
+      });
+
+      // Formulário de e-mail: abre o aplicativo de e-mail com os dados preenchidos
+      // TROCAR pelo e-mail real da empresa antes de publicar
+      var CONTACT_EMAIL = "aguacostadourada@gmail.com";
+      var form = document.getElementById("emailForm");
+      if (form) {
+        var estadoSelect = document.getElementById("f-estado");
+        var estadoAviso = document.getElementById("estado-aviso");
+        estadoSelect.addEventListener("change", function () {
+          estadoAviso.textContent =
+            estadoSelect.value && estadoSelect.value !== "AL"
+              ? "Atendemos Maragogi e região, em Alagoas. Você ainda pode enviar sua mensagem."
+              : "";
+        });
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+          var data = new FormData(form);
+          var produto = data.get("produto") || "Não informado";
+          var body = [
+            "Olá, Costa Dourada!",
+            "",
+            "Nome: " + (data.get("nome") || "Não informado"),
+            "E-mail para resposta: " + data.get("email"),
+            "Estado: " + estadoSelect.options[estadoSelect.selectedIndex].text,
+            "Produto de interesse: " + produto,
+            "",
+            data.get("mensagem"),
+            "",
+            "Enviado pelo site da Costa Dourada."
+          ].join("\n");
+          var subject = "Contato pelo site: " + produto;
+          window.location.href =
+            "mailto:" + CONTACT_EMAIL +
+            "?subject=" + encodeURIComponent(subject) +
+            "&body=" + encodeURIComponent(body);
+        });
+      }
+
+      var header = document.getElementById("header");
+      var floatBtn = document.getElementById("waFloat");
+      function onScroll() {
+        var y = window.scrollY || window.pageYOffset;
+        header.classList.toggle("scrolled", y > 8);
+        floatBtn.classList.toggle("show", y > window.innerHeight * 0.8);
+      }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>
+</body>
+</html>

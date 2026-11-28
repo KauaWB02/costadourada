@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://costadourada.vercel.app/sitemap.xml

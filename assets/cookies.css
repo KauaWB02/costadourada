@@ -1,0 +1,52 @@
+/* Aviso de cookies (usado no index.html e em privacidade.html) */
+.cookie-banner {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 80;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid rgba(17, 24, 39, .08);
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(17, 24, 39, .14);
+  font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.cookie-banner[hidden] { display: none; }
+.cookie-banner p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 24px;
+  color: #4b5565;
+}
+.cookie-banner a { color: #2b1b9e; }
+.cookie-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+/* Os dois botões têm o mesmo peso visual: a recusa não é mais escondida que o aceite */
+.cookie-actions button {
+  flex: 1;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid rgba(17, 24, 39, .08);
+  background: #ffffff;
+  color: #111827;
+  font: 500 15px/1 "DM Sans", system-ui, sans-serif;
+  cursor: pointer;
+}
+.cookie-actions button:hover { background: #eceff4; }
+.cookie-actions button:focus-visible {
+  outline: 2px solid #2b1b9e;
+  outline-offset: 3px;
+}
+@media (min-width: 640px) {
+  .cookie-banner { display: flex; align-items: center; gap: 24px; }
+  .cookie-banner p { flex: 1; }
+  .cookie-actions { margin-top: 0; flex: none; }
+  .cookie-actions button { flex: none; min-width: 120px; }
+}
