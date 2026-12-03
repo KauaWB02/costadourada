@@ -19,14 +19,14 @@ export function Story() {
         <div className="chapter__copy">
           <p className="eyebrow">{brand.meta}</p>
           <p className="brand-mark">Costa Dourada</p>
-          <h1>Água mineral direto da nossa fonte</h1>
+          <h1>{brand.headline}</h1>
           <p className="lede">{brand.sub}</p>
           <div className="actions">
             <a className="btn btn-primary" href={WA} data-wa="hero">
               Pedir pelo WhatsApp
             </a>
             <a className="link" href="#fonte">
-              Role para descer à fonte
+              Conheça a fonte
             </a>
           </div>
         </div>
@@ -35,10 +35,10 @@ export function Story() {
       <section className="chapter" id="fonte">
         <div className="chapter__copy">
           <p className="eyebrow">A fonte</p>
-          <h2>A água sobe da terra antes de chegar à mesa</h2>
+          <h2>A água vem da nossa fonte em Maragogi</h2>
           <p className="lede">
-            Em Maragogi, a Costa Dourada cuida da própria fonte. O scroll desce com a gota — e a
-            gota vira o garrafão que você conhece.
+            Não compramos de fora. A Costa Dourada engarrafa a água que sai da fonte própria e
+            entrega na região.
           </p>
           <figure className="media-card">
             <picture>
@@ -61,7 +61,7 @@ export function Story() {
 
       <section className="chapter" id="historia">
         <div className="chapter__copy">
-          <p className="eyebrow">30 anos</p>
+          <p className="eyebrow">Desde 1995</p>
           <h2>{about.title}</h2>
           <p className="lede">{about.lead}</p>
           <p>{about.body}</p>
@@ -74,7 +74,7 @@ export function Story() {
               </li>
             ))}
           </ul>
-          <ul className="values" aria-label="Nossos valores">
+          <ul className="values" aria-label="O que importa no dia a dia">
             {values.map((value) => (
               <li key={value.title}>
                 <h3>{value.title}</h3>
@@ -88,7 +88,7 @@ export function Story() {
       <section className="chapter" id="jornada">
         <div className="chapter__copy">
           <p className="eyebrow">Da fonte à sua casa</p>
-          <h2>Quatro etapas, uma água</h2>
+          <h2>Como a água chega</h2>
           <ol className="steps">
             {steps.map((step) => (
               <li key={step.index}>
@@ -105,11 +105,9 @@ export function Story() {
 
       <section className="chapter" id="produtos">
         <div className="chapter__copy">
-          <p className="eyebrow">Linha</p>
-          <h2>A água da Costa Dourada em três formatos</h2>
-          <p className="lede">
-            Enquanto a cena 3D muda de escala, escolha o formato que cabe na sua rotina.
-          </p>
+          <p className="eyebrow">Produtos</p>
+          <h2>Três formatos para pedir</h2>
+          <p className="lede">Garrafão para o dia a dia, garrafa grande para a geladeira, pequena para levar.</p>
           <div className="product-list">
             {products.map((product) => (
               <div className="product-row" key={product.size}>
@@ -152,14 +150,14 @@ export function Story() {
       <section className="chapter chapter--contact" id="contato">
         <div className="chapter__copy">
           <p className="eyebrow">Contato</p>
-          <h2>Peça sua água Costa Dourada</h2>
-          <p className="lede">Chame no WhatsApp, diga o que precisa e o seu bairro.</p>
+          <h2>Peça no WhatsApp</h2>
+          <p className="lede">Diga o produto e o bairro. Respondemos no horário comercial.</p>
           <div className="actions">
             <a className="btn btn-primary" href={WA} data-wa="final">
               Pedir pelo WhatsApp
             </a>
             <a className="link" href={IG} target="_blank" rel="noopener noreferrer">
-              Seguir no Instagram
+              Instagram
             </a>
           </div>
           <dl className="details">
@@ -193,8 +191,8 @@ export function Story() {
             </div>
           </dl>
           <div className="email-block">
-            <h3>Prefere mandar um e-mail?</h3>
-            <p>Deixe seus dados e a Costa Dourada responde pelo seu e-mail.</p>
+            <h3>Ou mande um e-mail</h3>
+            <p>Abrimos seu aplicativo de e-mail com a mensagem pronta.</p>
             <ContactForm />
           </div>
           <div className="map-wrap">

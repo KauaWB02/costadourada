@@ -97,9 +97,8 @@ export function Cookies() {
       <div className="cookie-banner" role="region" aria-label="Aviso de cookies" hidden={!open}>
         <div className="cookie-banner__inner">
           <p>
-            Usamos cookies para entender como o site é usado. Você pode aceitar a análise ou
-            continuar só com o essencial.{" "}
-            <a href="/privacidade.html">Política de privacidade</a>
+            Usamos cookies para medir o uso do site. Aceite a análise ou continue só com o
+            essencial. <a href="/privacidade.html">Política de privacidade</a>
           </p>
           <div className="cookie-banner__actions">
             <button type="button" className="btn btn-secondary btn-sm" onClick={() => choose("no")}>
