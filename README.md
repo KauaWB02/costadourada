@@ -2,7 +2,7 @@
 
 Site da Água Mineral Costa Dourada (Maragogi–AL).
 
-A página conta a história da fonte ao pedido: enquanto você rola, a gota vira garrafão e a escala muda com os formatos (20 L, 1,5 L, 500 mL). WhatsApp, formulário, mapa e privacidade seguem no fim.
+Scrollytelling com fundo 3D fixo: uma gota cai do céu e aterrissa na indústria de água enquanto as seções (fonte, história, jornada, produtos, contato) ocupam a página normalmente. WhatsApp, formulário, mapa e privacidade ficam no fim.
 
 ## Rodar localmente
 
