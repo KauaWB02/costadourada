@@ -10,53 +10,51 @@ export const brand = {
   name: "Costa Dourada",
   meta: "Maragogi, Alagoas · desde 1995",
   headline: "Água mineral direto da nossa fonte em Maragogi",
-  sub:
-    "Há 30 anos a Costa Dourada engarrafa a água da própria fonte e entrega para casas, comércios e empresas de Maragogi e região.",
+  sub: "Há 30 anos engarrafamos a água da própria fonte e entregamos em casas, comércios e empresas de Maragogi e região.",
 }
 
 export const facts = [
-  { figure: "30 anos", label: "de água mineral em Maragogi" },
-  { figure: "1 fonte", label: "própria, de onde vem toda a nossa água" },
-  { figure: "Local", label: "envase e equipe da região" },
-  { figure: "Entrega", label: "em Maragogi e região" },
+  { figure: "30 anos", label: "engarrafando em Maragogi" },
+  { figure: "1 fonte", label: "própria, sem comprar de fora" },
+  { figure: "Local", label: "envase e equipe daqui" },
+  { figure: "Entrega", label: "Maragogi e região" },
 ]
 
 export const about = {
   title: "Uma empresa de Maragogi, feita por quem é daqui",
   lead:
-    "A Costa Dourada nasceu com um objetivo simples: levar água mineral de qualidade, direto da fonte, para as famílias e os negócios da nossa região.",
+    "A Costa Dourada existe para levar água mineral da nossa fonte às famílias e aos negócios da região.",
   body:
-    "Ao longo de 30 anos crescemos sem perder o que nos trouxe até aqui: trabalho, respeito às nossas raízes e compromisso com quem confia na nossa água.",
-  tagline: "Pureza e qualidade direto da fonte",
+    "Em 30 anos crescemos sem mudar o básico: trabalho local, respeito às raízes e compromisso com quem bebe a nossa água.",
+  tagline: "Da fonte ao garrafão, aqui em Maragogi",
 }
 
 export const values = [
-  { title: "Trabalho", text: "O trabalho por aqui não para" },
-  { title: "Liberdade", text: "Construir um futuro melhor" },
-  { title: "Família", text: "Parte da rotina de tantas famílias" },
-  { title: "Raízes", text: "Sem esquecer de onde viemos" },
+  { title: "Trabalho", text: "Envase, carga e entrega no mesmo dia útil" },
+  { title: "Família", text: "Água que entra na rotina de casa e de comércio" },
+  { title: "Raízes", text: "Fonte, equipe e entrega na própria região" },
 ]
 
 export const steps = [
   {
     index: "01",
     title: "A fonte",
-    text: "A água vem da nossa fonte, em Maragogi",
+    text: "A água sai da nossa fonte em Maragogi",
   },
   {
     index: "02",
     title: "O envase",
-    text: "Garrafões e garrafas são envasados e rotulados na nossa própria estrutura",
+    text: "Garrafões e garrafas saem rotulados da nossa estrutura",
   },
   {
     index: "03",
     title: "A equipe",
-    text: "Um time dedicado acompanha cada etapa, do envase à carga",
+    text: "O time local acompanha do envase à carga",
   },
   {
     index: "04",
     title: "A entrega",
-    text: "A água chega a casas, comércios e empresas de Maragogi e região",
+    text: "Chega em casas, comércios e empresas da região",
   },
 ]
 
@@ -64,19 +62,19 @@ export const products = [
   {
     name: "Garrafão",
     size: "20 L",
-    desc: "Para casa, comércio e escritório",
+    desc: "Casa, comércio e escritório",
     track: "garrafao",
   },
   {
     name: "Garrafa grande",
     size: "1,5 L",
-    desc: "Para a geladeira e o dia a dia",
+    desc: "Geladeira e dia a dia",
     track: "garrafa",
   },
   {
     name: "Garrafa pequena",
     size: "500 mL",
-    desc: "Para levar para onde for",
+    desc: "Para levar",
     track: "pequenas",
   },
 ]

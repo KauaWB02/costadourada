@@ -1,6 +1,6 @@
 import { useStoryProgress } from "../hooks/useStoryProgress"
 
-const labels = ["Abertura", "Fonte", "História", "Jornada", "Produtos", "Pedido"]
+const labels = ["Início", "Fonte", "História", "Entrega", "Produtos", "Pedido"]
 
 export function ProgressRail() {
   const { progress, chapter } = useStoryProgress()
