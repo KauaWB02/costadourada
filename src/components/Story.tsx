@@ -14,9 +14,9 @@ import { ContactForm } from "./ContactForm"
 
 export function Story() {
   return (
-    <div className="story">
+    <>
       <section className="chapter chapter--hero" id="topo">
-        <div className="chapter__copy">
+        <div className="chapter__inner">
           <p className="eyebrow">{brand.meta}</p>
           <p className="brand-mark">Costa Dourada</p>
           <h1>{brand.headline}</h1>
@@ -33,19 +33,19 @@ export function Story() {
       </section>
 
       <section className="chapter" id="fonte">
-        <div className="chapter__copy">
+        <div className="chapter__inner chapter__inner--panel">
           <p className="eyebrow">A fonte</p>
           <h2>A água vem da nossa fonte em Maragogi</h2>
           <p className="lede">
-            Não compramos de fora. A Costa Dourada engarrafa a água que sai da fonte própria e
-            entrega na região.
+            Não compramos de fora. A Costa Dourada engarrafa a água da fonte própria e entrega na
+            região.
           </p>
           <figure className="media-card">
             <picture>
               <source
                 type="image/webp"
                 srcSet="/assets/hero-fonte-800.webp 800w, /assets/hero-fonte-1280.webp 1280w"
-                sizes="(min-width: 900px) 36vw, 92vw"
+                sizes="(min-width: 900px) 560px, 92vw"
               />
               <img
                 src="/assets/hero-fonte.jpg"
@@ -60,7 +60,7 @@ export function Story() {
       </section>
 
       <section className="chapter" id="historia">
-        <div className="chapter__copy">
+        <div className="chapter__inner chapter__inner--panel">
           <p className="eyebrow">Desde 1995</p>
           <h2>{about.title}</h2>
           <p className="lede">{about.lead}</p>
@@ -86,7 +86,7 @@ export function Story() {
       </section>
 
       <section className="chapter" id="jornada">
-        <div className="chapter__copy">
+        <div className="chapter__inner chapter__inner--panel">
           <p className="eyebrow">Da fonte à sua casa</p>
           <h2>Como a água chega</h2>
           <ol className="steps">
@@ -104,10 +104,12 @@ export function Story() {
       </section>
 
       <section className="chapter" id="produtos">
-        <div className="chapter__copy">
+        <div className="chapter__inner chapter__inner--panel">
           <p className="eyebrow">Produtos</p>
           <h2>Três formatos para pedir</h2>
-          <p className="lede">Garrafão para o dia a dia, garrafa grande para a geladeira, pequena para levar.</p>
+          <p className="lede">
+            Garrafão para o dia a dia, garrafa grande para a geladeira, pequena para levar.
+          </p>
           <div className="product-list">
             {products.map((product) => (
               <div className="product-row" key={product.size}>
@@ -133,7 +135,7 @@ export function Story() {
               <source
                 type="image/webp"
                 srcSet="/assets/linha-produtos-640.webp 640w, /assets/linha-produtos-1152.webp 1152w"
-                sizes="(min-width: 900px) 36vw, 92vw"
+                sizes="(min-width: 900px) 560px, 92vw"
               />
               <img
                 src="/assets/linha-produtos.jpg"
@@ -148,7 +150,7 @@ export function Story() {
       </section>
 
       <section className="chapter chapter--contact" id="contato">
-        <div className="chapter__copy">
+        <div className="chapter__inner chapter__inner--panel">
           <p className="eyebrow">Contato</p>
           <h2>Peça no WhatsApp</h2>
           <p className="lede">Diga o produto e o bairro. Respondemos no horário comercial.</p>
@@ -208,6 +210,6 @@ export function Story() {
           </div>
         </div>
       </section>
-    </div>
+    </>
   )
 }

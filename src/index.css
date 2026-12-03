@@ -215,17 +215,12 @@ h3 {
   color: var(--ink);
 }
 
-.experience {
-  position: relative;
-}
-
-.experience__sticky {
-  position: sticky;
-  top: 0;
-  height: 100dvh;
-  overflow: hidden;
-  background:
-    linear-gradient(180deg, #eef3f8 0%, #f5f7fa 48%, #e8eef5 100%);
+/* Fundo 3D fixo */
+.scene-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
 }
 
 .scene-stage,
@@ -242,6 +237,7 @@ h3 {
 .scene-fallback {
   display: grid;
   place-items: center;
+  background: linear-gradient(180deg, #b9d7f5, #eef3f8);
   padding: 18% 8% 12%;
 }
 
@@ -249,90 +245,33 @@ h3 {
   width: min(480px, 78vw);
 }
 
-.atmosphere {
-  pointer-events: none;
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    90deg,
-    rgba(245, 247, 250, 0.97) 0%,
-    rgba(245, 247, 250, 0.82) 34%,
-    rgba(245, 247, 250, 0.2) 58%,
-    transparent 74%
-  );
-}
-
-.progress-rail {
-  display: none;
-  position: absolute;
-  top: 50%;
-  right: 24px;
-  z-index: 5;
-  translate: 0 -50%;
-}
-
-.progress-rail__bar {
-  width: 2px;
-  height: 140px;
-  margin: 0 0 12px auto;
-  background: rgba(17, 24, 39, 0.12);
-  overflow: hidden;
-}
-
-.progress-rail__bar span {
-  display: block;
-  width: 100%;
-  height: 100%;
-  background: var(--blue);
-  transform-origin: top;
-  transform: scaleY(0);
-}
-
-.progress-rail ol {
-  display: grid;
-  gap: 8px;
-  text-align: right;
-}
-
-.progress-rail li {
-  color: var(--ink-mute);
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.progress-rail li[data-active="true"] {
-  color: var(--blue);
-  font-weight: 500;
-}
-
-.story {
+/* Conteúdo por cima, seções 100vh */
+.story-main {
   position: relative;
-  z-index: 2;
-  margin-top: -100dvh;
-  pointer-events: none;
+  z-index: 1;
 }
 
 .chapter {
   min-height: 100dvh;
   display: flex;
   align-items: center;
-  padding: 110px 20px 80px;
+  justify-content: flex-start;
+  padding: 96px 20px 64px;
 }
 
-.chapter__copy {
+.chapter__inner {
   width: min(520px, 100%);
+}
+
+.chapter__inner--panel {
   padding: 28px 24px;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: var(--panel);
-  pointer-events: auto;
+  background: rgba(255, 255, 255, 0.94);
 }
 
-.chapter--hero .chapter__copy {
-  border: 0;
-  background: transparent;
-  padding: 0;
+.chapter--hero .chapter__inner {
+  width: min(480px, 100%);
 }
 
 .eyebrow {
@@ -346,7 +285,7 @@ h3 {
 .brand-mark {
   margin-bottom: 8px;
   font-family: "Newsreader", Georgia, serif;
-  font-size: clamp(2.6rem, 7vw, 4.8rem);
+  font-size: clamp(2.8rem, 8vw, 5rem);
   line-height: 0.92;
   letter-spacing: -0.04em;
   color: #0b1220;
@@ -354,7 +293,7 @@ h3 {
 
 .chapter h1 {
   max-width: 14ch;
-  font-size: clamp(1.85rem, 4.2vw, 2.8rem);
+  font-size: clamp(1.9rem, 4.4vw, 2.9rem);
   line-height: 1.08;
 }
 
@@ -593,7 +532,7 @@ h3 {
 
 .site-footer {
   position: relative;
-  z-index: 3;
+  z-index: 2;
   padding: 28px 20px 110px;
   border-top: 1px solid var(--line);
   background: #fff;
@@ -705,41 +644,34 @@ h3 {
     display: flex;
   }
 
-  .progress-rail {
-    display: block;
-  }
-
   .chapter {
-    padding: 120px 7vw 90px;
+    padding: 110px 7vw 72px;
   }
 
-  .chapter__copy {
-    width: min(480px, 40vw);
-  }
-
-  .chapter--hero .chapter__copy {
-    width: min(560px, 44vw);
-  }
-
-  .chapter--contact .chapter__copy {
+  .chapter--hero .chapter__inner {
     width: min(520px, 42vw);
+  }
+
+  .chapter__inner--panel {
+    width: min(560px, 44vw);
   }
 }
 
 @media (max-width: 899px) {
-  .atmosphere {
-    background: linear-gradient(
-      to top,
-      rgba(245, 247, 250, 0.96) 0%,
-      rgba(245, 247, 250, 0.72) 42%,
-      rgba(245, 247, 250, 0.2) 70%,
-      transparent 100%
-    );
-  }
-
   .chapter {
     align-items: flex-end;
-    padding-bottom: 120px;
+    padding-bottom: 48px;
+  }
+
+  .chapter--hero {
+    align-items: flex-end;
+  }
+
+  .chapter--hero .chapter__inner {
+    padding: 20px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.94);
   }
 
   .cookie-banner {

@@ -3,7 +3,6 @@ import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { Cookies } from "./components/Cookies"
 import { Header } from "./components/Header"
-import { ProgressRail } from "./components/ProgressRail"
 import { Story } from "./components/Story"
 import { WA, IG } from "./data/content"
 import { StoryProgressProvider, useReducedMotion } from "./hooks/useStoryProgress"
@@ -15,19 +14,19 @@ const SceneCanvas = lazy(() =>
 gsap.registerPlugin(ScrollTrigger)
 
 export default function App() {
-  const scroller = useRef<HTMLDivElement>(null)
+  const storyRef = useRef<HTMLElement>(null)
   const [progress, setProgress] = useState(0)
   const reduced = useReducedMotion()
 
   useEffect(() => {
-    const root = scroller.current
+    const root = storyRef.current
     if (!root) return
 
     const trigger = ScrollTrigger.create({
       trigger: root,
       start: "top top",
       end: "bottom bottom",
-      scrub: reduced ? false : 0.45,
+      scrub: reduced ? false : 0.55,
       onUpdate: (self) => setProgress(self.progress),
     })
 
@@ -42,18 +41,17 @@ export default function App() {
         Pular para o conteúdo
       </a>
       <Header />
-      <div className="experience" ref={scroller}>
-        <div className="experience__sticky">
-          <Suspense fallback={<div className="scene-fallback" aria-hidden="true" />}>
-            <SceneCanvas />
-          </Suspense>
-          <ProgressRail />
-          <div className="atmosphere" aria-hidden="true" />
-        </div>
-        <main id="conteudo">
-          <Story />
-        </main>
+
+      <div className="scene-bg" aria-hidden="true">
+        <Suspense fallback={<div className="scene-fallback" />}>
+          <SceneCanvas />
+        </Suspense>
       </div>
+
+      <main id="conteudo" ref={storyRef} className="story-main">
+        <Story />
+      </main>
+
       <footer className="site-footer">
         <div className="footer-inner">
           <a href="#topo" className="brand" aria-label="Costa Dourada, início">
@@ -79,7 +77,13 @@ export default function App() {
           © 2026 Água Mineral Costa Dourada · CNPJ 00.741.946/0001-09 · Maragogi, AL
         </p>
       </footer>
-      <a className="wa-float" href={WA} data-wa="contato" aria-label="Falar com a Costa Dourada no WhatsApp">
+
+      <a
+        className="wa-float"
+        href={WA}
+        data-wa="contato"
+        aria-label="Falar com a Costa Dourada no WhatsApp"
+      >
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
         </svg>
