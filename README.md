@@ -33,11 +33,17 @@ npm run preview
 - Endereço: Rodovia AL-101 km 06, Ponta de Mangue, Maragogi–AL
 - Instagram: [@agua.costadourada](https://www.instagram.com/agua.costadourada/)
 
+## Créditos 3D
+
+- Gota: [CC0 – Drops](https://opengameart.org/content/drops) por [plaggy](https://sketchfab.com/plaggy) (também no Sketchfab)
+- Splash: [Rain splash ring](https://3dassets.dev/assets/vfx-mesh-library-rain-splash-ring-370934d8) (CC0)
+
 ## Pastas
 
 | Caminho | Função |
 | --- | --- |
 | `src/scene/` | Cena Three.js |
+| `public/models/` | Modelos GLB (gota, splash) |
 | `src/components/Story.tsx` | Capítulos |
 | `src/data/content.ts` | Textos e contatos |
 | `public/assets/` | Fotos e fontes |
