@@ -1,6 +1,6 @@
-import { useRef } from "react"
+import { Suspense, useRef } from "react"
 import { Canvas, useFrame, useThree } from "@react-three/fiber"
-import { ContactShadows } from "@react-three/drei"
+import { ContactShadows, Environment } from "@react-three/drei"
 import * as THREE from "three"
 import { Industry } from "./Industry"
 import { WaterDrop } from "./WaterDrop"
@@ -97,11 +97,14 @@ function SceneBody() {
       <SkyWash />
       <color attach="background" args={["#b9d7f5"]} />
       <fog attach="fog" args={["#b9d7f5", 10, 28]} />
-      <ambientLight intensity={0.95} />
-      <hemisphereLight args={["#e8f4ff", "#c5d0db", 0.55]} />
-      <directionalLight position={[6, 11, 5]} intensity={1.4} color="#ffffff" castShadow />
-      <directionalLight position={[-5, 3, -2]} intensity={0.35} color="#a8c8e8" />
-      <WaterDrop />
+      <ambientLight intensity={0.75} />
+      <hemisphereLight args={["#e8f4ff", "#c5d0db", 0.5]} />
+      <directionalLight position={[6, 11, 5]} intensity={1.55} color="#ffffff" castShadow />
+      <directionalLight position={[-5, 3, -2]} intensity={0.4} color="#a8c8e8" />
+      <Suspense fallback={null}>
+        <Environment preset="warehouse" environmentIntensity={0.55} />
+        <WaterDrop />
+      </Suspense>
       <Industry />
       <GroundShadow />
     </>
